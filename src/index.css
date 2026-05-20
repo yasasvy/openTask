@@ -1,0 +1,104 @@
+:root {
+  --bg: #f5efe5;
+  --bg-accent: radial-gradient(circle at top left, #f8d6b3 0, transparent 32%),
+    radial-gradient(circle at top right, #b8d8d1 0, transparent 30%),
+    linear-gradient(180deg, #f9f4ec 0%, #f0e6d8 100%);
+  --panel: rgba(255, 251, 246, 0.88);
+  --border: rgba(78, 61, 39, 0.14);
+  --text: #4c4135;
+  --text-h: #21160d;
+  --muted: #75685b;
+  --muted-strong: #5b4c3f;
+  --chip: #ece1d0;
+  --chip-soft: #f4eadb;
+  --shadow-soft: 0 16px 40px rgba(73, 52, 31, 0.08);
+  --sans: 'Segoe UI', 'Trebuchet MS', Verdana, sans-serif;
+  --heading: Georgia, 'Times New Roman', serif;
+  font-family: var(--sans);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html[data-theme="dark"] {
+  --bg: #1c1612;
+  --bg-accent: radial-gradient(circle at top left, #2e1f0e 0, transparent 32%),
+    radial-gradient(circle at top right, #0e2420 0, transparent 30%),
+    linear-gradient(180deg, #1e1814 0%, #181210 100%);
+  --panel: rgba(38, 30, 24, 0.92);
+  --border: rgba(255, 225, 180, 0.1);
+  --text: #c9b99e;
+  --text-h: #ede0cc;
+  --muted: #8a7a6a;
+  --muted-strong: #a89888;
+  --chip: #312820;
+  --chip-soft: #3a2e24;
+  --shadow-soft: 0 16px 40px rgba(0, 0, 0, 0.5);
+  color: var(--text);
+  background: var(--bg);
+}
+
+html[data-theme="dark"] body {
+  background: var(--bg-accent);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: var(--bg-accent);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-h);
+}
+
+h1 {
+  font-family: var(--heading);
+  font-size: clamp(2.2rem, 4vw, 4.2rem);
+  line-height: 0.98;
+  margin-bottom: 14px;
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
