@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 :root {
   --bg: #f5efe5;
   --bg-accent: radial-gradient(circle at top left, #f8d6b3 0, transparent 32%),
@@ -48,7 +50,7 @@ html[data-theme="dark"] body {
 }
 
 * {
-  box-sizing: border-box;
+  @apply box-border;
 }
 
 html {
@@ -56,22 +58,19 @@ html {
 }
 
 body {
-  margin: 0;
-  min-width: 320px;
-  min-height: 100vh;
-  overflow-x: hidden;
+  @apply m-0 min-h-screen min-w-80 overflow-x-hidden;
   background: var(--bg-accent);
 }
 
 #root {
-  min-height: 100vh;
+  @apply min-h-screen;
 }
 
 h1,
 h2,
 h3,
 p {
-  margin: 0;
+  @apply m-0;
 }
 
 h1,
